@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.eggs/
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups (may contain sensitive data)
+backups/
+*.bak
+
+# Test outputs
+*.csv
+/C:/backups/
+
+# Cursor (keep mcp.json but ignore other temp files)
+.cursor/*
+!.cursor/mcp.json
+
+# Distribution
+dist/
+build/

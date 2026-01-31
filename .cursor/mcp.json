@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "local-sqlserver": {
+      "type": "stdio",
+      "command": "${workspaceFolder}\\\\.venv\\\\Scripts\\\\python.exe",
+      "args": ["-u", "${workspaceFolder}\\\\run_mcp_sql_server.py"],
+      "autoApprove": ["list_tables", "sql_job_status", "backup_tables", "error_logs", "job_schedules", "long_running_jobs", "index_fragmentation", "table_sizes"],
+      "env": {
+        "SQL_SERVER": "localhost",
+        "SQL_DATABASE": "master",
+        "SQL_TRUSTED_CONNECTION": "true",
+        "SQL_DRIVER": "ODBC Driver 18 for SQL Server",
+        "SQL_ENCRYPT": "true",
+        "SQL_TRUST_SERVER_CERTIFICATE": "true"
+      }
+    }
+  }
+}
+
